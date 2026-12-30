@@ -10,7 +10,7 @@
 | --- | ---: | --- | --- |
 | 倍控 BKHD C246-NAS-ITX | 1 | **170 × 170**，水平放置的板宽 × 板深。高度随 CPU、内存和插头变化 | LGA1151、DDR4 UDIMM、8 个原生 SATA 数据口、24 针主电源和 4 针 CPU 供电。六块 SATA 盘无需扩展卡。[倍控规格](https://www.bkipc.com/cn/product/c246-nas-itx-mb.html) · [V1.0 手册](https://bkminipc.com/download/bkhd-c246-nas-itx-v1-0-product-manual_en/?tmstv=1768836231#page=7) |
 | 希捷 16 TB 3.5 英寸硬盘 | 6 | 竖装单盘按 **26.11 × 101.85 × 146.99** 最大外形预留，未含盘托与插头。按 [Exos X16 数据表](https://www.seagate.com/files/www-content/datasheets/pdfs/exos-x16-DS2011-2-1910US-en_US.pdf#page=2)及 [IronWolf ST16000VN001](https://www.seagate.com/products/nas-drives/ironwolf-hard-drive/) 核对 | **用户已确认 SATA 接口**。完整 ST 料号待记录，用于核对固定孔型、起转电流、重量和温度规格 |
-| Dell 3.5 英寸银色翻柄金属托 | 6 | 照片未见 DP/N 或标尺。以 [F238F / G302D / X968D 经销商资料](https://store.emprgroup.com.au/p-532878-dell-f238f-assembly-carrier-hard-drive-sas-satau-35.aspx) 暂估，原长 × 宽 × 高 191 × 106 × 29，竖装约 **29 × 106 × 191** | 仅外观候选。资料未给测量基准、把手状态、导轨或锁钩位置。盘托包住硬盘，两者深度不相加。[正面概念图](../img/D6-248/01整机正面-盲插版.png)已按照片改为银色翻柄，未确认铰链方向与装配尺寸 |
+| Dell 3.5 英寸银色翻柄金属托 | 6 | 照片未见 DP/N 或标尺。以 [F238F / G302D / X968D 经销商资料](https://store.emprgroup.com.au/p-532878-dell-f238f-assembly-carrier-hard-drive-sas-satau-35.aspx) 暂估，原长 × 宽 × 高 191 × 106 × 29，竖装约 **29 × 106 × 191** | 仅外观候选。资料未给测量基准、把手状态、导轨或锁钩位置。盘托包住硬盘，两者深度不相加。[正面概念图](../img/D6-248/01整机正面-前后通风.png)已按照片改为银色翻柄，未确认铰链方向与装配尺寸 |
 
 ### 盘托与硬盘的配合
 
@@ -32,7 +32,7 @@
 | 半高 PCIe 扩展位 | 1 位 | 暂按卡长 175、卡高 70、单槽厚度方向约 20 试排，尺寸分轴独立检查。可更换半高挡片，卡端插头、散热片、折边和进风另计。见[六款参考卡及验收方法](D6-248-review.md#半高-pcie-样本与预留) |
 | 后置排风扇，标准款 | 2 | [Noctua NF-A9 PWM](https://www.noctua.at/en/products/nf-a9-pwm/specifications) 裸框 **92 × 92 × 25**，含垫 **93 × 93 × 27**。四孔中心距 **82.5 × 82.5**。优先按含垫设计。若选 [chromax 版尺寸图](https://cdn.noctua.at/media/d50ec2da/Noctua%20NF-A9%20PWM%20Chromax%20Specification.pdf?download=true#page=2)，框孔 Ø4.30 ±0.10，孔距 82.50 ±0.30，厚度 ±0.50。框孔直径不能直接当作打印件螺纹底孔 |
 | 后置薄扇，盲插优先试排 | 替换上项 | [NF-A9x14 PWM](https://www.noctua.at/en/products/nf-a9x14-pwm/specifications) 裸框 **92 × 92 × 14**，含垫 **92 × 92 × 15**。两种方案均需六盘满载测温，不能只凭厚度判断散热 |
-| 黑色金属护网 | 2 | [Orion G92-16B](https://orionfans.com/productFiles/datasheet/G92.pdf) 圆环 Ø90 ±0.5，高 5.5 ±0.5，四孔 Ø4.9 ±0.5，孔距 82.5 ±0.5。外装时名义总深约 253.5，另核对安装耳、螺丝头和外接线 |
+| 黑色金属护网（外装备选） | 2 | [Orion G92-16B](https://orionfans.com/productFiles/datasheet/G92.pdf) 圆环 Ø90 ±0.5，高 5.5 ±0.5，四孔 Ø4.9 ±0.5，孔距 82.5 ±0.5。外装时名义总深约 253.5，另核对安装耳、螺丝头和外接线 |
 | 风扇供电 | 1 组 | 倍控 V1.0 手册列 1 个 CPU_FAN、1 个 SYS_FAN。两只后扇预留一分二 PWM 线或独立供电集线器位置，使用前按手中板版次、接口额定电流和两扇总电流核对 |
 | CPU 下压散热器 | 1 | [NH-L9i](https://www.noctua.at/en/products/nh-l9i/specifications) 作 LGA1151 低矮参考，底面 95 × 95，含风扇高 **37**，不含主板支柱、PCB 和 CPU 堆高。CPU 型号未定，暂不判断散热能力 |
 | DDR4 UDIMM | 按配置 | [Kingston KVR26N19S8/8 图纸](https://www.kingston.com/datasheets/KVR26N19S8_8.pdf#page=2) 板长 133.35、高 31.25。按实际插槽、散热马甲和卡扣开启高度复核 |
@@ -47,7 +47,7 @@
 | SATA 7 针数据线 | 6 | [StarTech SATA12LA1](https://media.startech.com/downloads/image/SATA12LA1_Diagram.pdf) 示例线长 300 ±15。弯头外形三向约 14 × 14.1 × 13.3，直头约 14 × 6.2 × 18.1 | 先用一根核对弯头方向、相邻接口间距、插拔空间和最远盘位走线路径。线长仅为样例 |
 | SATA 15 针电源 | 6 个盘端 | [Molex 67926 插头图纸](https://www.ic-components.fr/files/bf/0679260001.pdf#page=1) 图示主体宽 23.12 ±0.15，轴向尺寸 18.10，未计装线盖、卡扣和线束 | 核对供电线各接头间距与 36 盘距，实际插合后的突出量需和数据线一起量。两种插头并排，长度不能相加 |
 | 圆形金属带灯电源按钮 | 1 | 成品，建议常开自复位，灯环承担电源指示。无前置 USB | 按实物图纸确定面板孔径、螺母外径、端子与弯线空间，核对灯环与电源指示信号的匹配。前面板接线须能在上层托板抽出前断开 |
-| 上层可拆防尘网 | 按进风口配置 | 预留滤网和独立拆卸空间 | 确认网框厚度、取出方向及与后抽托板的间隙 |
+| 前后可拆防尘网 | 仅前、后通风区 | 顶面和左右侧均为实板，不设网框或通风孔。后滤网与蜂窝护网分开 | 核对网框厚度、取出方向、托板及风扇间隙，按风扇实际内移量扣减线束空间 |
 | 机箱可拆结构紧固件 | 数量待定 | M3 热熔铜螺母配 M3 机器螺丝 | 按嵌件外径和长度打 PETG 试片。成品零件自带螺孔按原规格选螺丝 |
 | 逐盘活动灯 | 6 路 | 固定灯板或独立灯座，暂按 36 盘距。若前框沿 216 宽盘笼居中，每灯横向中心距笼左侧依次为 18、54、90、126、162、198 | 优先试配盘托原导光窗，否则置于固定框。灯位需按实物偏移，不能遮挡翻柄或跨越活动接缝 |
 | 活动灯信号与线束 | 1 套 | 预留独立可拆接口和六路灯驱动空间，方案待验证 | 实际控制板及连接器选定后复核尺寸，不与 PCIe 插卡或盘尾风扇争空间。六路独立活动信号不能由一个 HDD_LED 并联获得 |
